@@ -1,0 +1,6 @@
+{
+  "name": "Bastion Vale",
+  "description": "A hand-painted storybook 2D tower defense game with 110 levels across 5 biomes, 8 towers with 16 Tier-4 ultimates, 3 heroes, and a one-thumb radial build menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
